@@ -3,4 +3,4 @@
 3. Press the button `Install...`
 4. And select the previously downloaded zip file
 5. Find the plugin and check the box for activation.
-6. Press `N` button and go to the `Hatcher` tab
+6. Press `N` button and go to the `PandaTools` tab

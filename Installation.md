@@ -5,7 +5,7 @@ To satisfy the dependencies, you need to take a few steps.
 
 ### Step 1
 
-Update pip, in the blender, go to the scripting tab.
+Update pip, in the blender, go to the "Scripting" tab.
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 

@@ -8,17 +8,13 @@ Update pip, in the blender, go to the "Scripting" tab.
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 
 In the python prompt, enter: 
-
 ```py
 import pip
 ```
-
 Click button, "Enter" and enter:
-
 ```py
 pip.main(['install', '--upgrade', 'pip'])
 ```
-
 Click button, "Enter".
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_3.png)

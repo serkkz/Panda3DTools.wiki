@@ -7,11 +7,11 @@ To satisfy the dependencies, you need to take a few steps.
 
 Update pip, in the blender, go to the scripting tab.
 
-![Image alt](https://github.com/serkkz/res/blob/master/ModColor.png)
+![Image alt](https://github.com/serkkz/res/blob/master/pic_1t.png)
 
 In the python prompt, enter: 
 
-![Image alt](https://github.com/serkkz/res/blob/master/ModColor.png)
+![Image alt](https://github.com/serkkz/res/blob/master/pic_1.png)
 
 ```py
 import pip
@@ -23,14 +23,14 @@ Click button, "Enter" and enter:
 pip.main(['install', '--upgrade', 'pip'])
 ```
 
-![Image alt](https://github.com/serkkz/res/blob/master/ModColor.png)
+![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 
 After the pip update message, enter:
 
 ```py
 pip.main(['install', 'panda3d'])
 ```
-![Image alt](https://github.com/serkkz/res/blob/master/ModColor.png)
+![Image alt](https://github.com/serkkz/res/blob/master/pic_3.png)
 
 Do not pay attention to the warnings, they will not affect the functionality of the plugin.
 

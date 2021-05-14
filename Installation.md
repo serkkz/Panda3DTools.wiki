@@ -24,6 +24,7 @@ pip.main(['install', '--upgrade', 'pip'])
 Click button, "Enter".
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_3.png)
+
 After the pip update message, enter:
 
 ```py
@@ -33,6 +34,7 @@ pip.main(['install', 'panda3d'])
 Click button, "Enter"
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_4.png)
+
 Do not pay attention to the warnings, they will not affect the functionality of the plugin.
 
 ### Step 2

@@ -11,6 +11,8 @@ Update pip, in the blender, go to the scripting tab.
 
 In the python prompt, enter: 
 
+![Image alt](https://github.com/serkkz/res/blob/master/ModColor.png)
+
 ```py
 import pip
 ```

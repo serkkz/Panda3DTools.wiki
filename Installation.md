@@ -7,11 +7,9 @@ To satisfy the dependencies, you need to take a few steps.
 
 Update pip, in the blender, go to the scripting tab.
 
-![Image alt](https://github.com/serkkz/res/blob/master/pic_1t.png)
+![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 
 In the python prompt, enter: 
-
-![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 
 ```py
 import pip

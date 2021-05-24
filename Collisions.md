@@ -1,4 +1,4 @@
-The plugin supports the export of collisions.
+The plugin supports the export of collisions. Currently, it is possible to export 'CollisionPolygon'.
 
 However, there are a number of nuances that should be taken into account. It is preferable to use polygons with four sides, of course, they must be coplanar.
 

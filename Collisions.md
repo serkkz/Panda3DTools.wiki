@@ -6,4 +6,4 @@ It is not easy to turn a ready-made grid into coplanar triangles, so you should 
 
 To check the number of sides and the coplanarity of polygons, the tools are built into the exporter.
 
-
+You can skip the step of bringing polygons to coplanarity, of course, and ignore the use of polygons with only four sides. However, as I said above, this will be converted to triangles. This means that the collision check time will be longer. In the case of a single plane, which is coplanar and non-coplanar, the time will differ exactly twice.

@@ -33,7 +33,7 @@ Do not pay attention to the warnings, they will not affect the functionality of 
 
 Now you can install the plugin.
 
-1. Download it the plugin as a [zip](https://github.com/serkkz/Panda3DTools/archive/refs/heads/main.zip) file.
+1. Download it the plugin as a [zip](https://github.com/serkkz/Panda3DTools/releases/download/0.1/PandaTools.zip) file.
 2. Opening the settings window `Edit -> Preferences... -> Add-ons`
 3. Press the button `Install...`
 4. And select the previously downloaded zip file

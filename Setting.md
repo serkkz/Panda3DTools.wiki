@@ -82,7 +82,7 @@ For example:
 
 Directory project: **D:\mygame**
 
-Relative catalog: **Object**
+Relative catalog: **Other**
 
 File name: **Group**
 

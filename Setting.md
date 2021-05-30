@@ -82,7 +82,7 @@ Directory project: **D:\mygame**
 
 Relative catalog: **Object**
 
-File name: Group
+File name: **Group**
 
 Creates such a path.
 

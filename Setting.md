@@ -27,6 +27,8 @@ mygame
   Scene
     Scene.bam
 ```
+Objects that are not supported will be ignored when exporting.
+
 ### Object
 
 Active when there is selected object.

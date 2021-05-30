@@ -6,4 +6,6 @@ It is not easy to turn a ready-made grid into coplanar triangles, so you should 
 
 ![Image alt](https://github.com/serkkz/res/blob/master/interface_collides.png)
 
-You can skip the step of bringing polygons to coplanarity, of course, and ignore the use of polygons with only four sides. However, as I said above, this will be converted to triangles. This means that the collision check time will be longer. In the case of a single plane, which is coplanar and non-coplanar, the time will differ exactly twice.
+You can skip the step of bringing polygons to coplanarity, of course, and ignore the use of polygons with only four sides. However, as I said above, this will be converted to triangles. This means that the collision check time will be longer. 
+
+In the case of a single plane, which is coplanar and non-coplanar, the time will differ exactly twice.

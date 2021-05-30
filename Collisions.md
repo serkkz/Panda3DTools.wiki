@@ -10,8 +10,8 @@ In object mode, click on the `Checking not Quad` button. Polygons with more than
 
 In object mode, click on the `Checking not Coplanarity` button. Polygons with four sides that are not coplanar will be selected and will be split into triangles when exporting.
 
-When assigning material to a polygon, it will be split into an additional **CollisionNode** when exporting. In this case, to configure the masks and display, select the desired material.
+You can skip the step of bringing polygons to coplanarity, of course, and ignore the use of polygons with only four sides. However, as I said above, this will be converted to triangles. This means that the collision check time will be longer. 
 
 In the case of a single plane, which is coplanar and non-coplanar, the time will differ exactly twice.
 
-You can skip the step of bringing polygons to coplanarity, of course, and ignore the use of polygons with only four sides. However, as I said above, this will be converted to triangles. This means that the collision check time will be longer. 
+When assigning material to a polygon, it will be split into an additional **CollisionNode** when exporting. In this case, to configure the masks and display, select the desired material.

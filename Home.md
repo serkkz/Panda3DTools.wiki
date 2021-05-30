@@ -4,4 +4,4 @@ Welcome to the PandaTools wiki!
 
 [Setting](https://github.com/serkkz/Panda3DTools/wiki/Setting)
 
-[Setting](https://github.com/serkkz/Panda3DTools/wiki/Collisions)
+[Collisions](https://github.com/serkkz/Panda3DTools/wiki/Collisions)

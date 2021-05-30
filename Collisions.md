@@ -6,9 +6,9 @@ It is not easy to turn a ready-made grid into coplanar triangles, so you should 
 
 ![Image alt](https://github.com/serkkz/res/blob/master/interface_collides.png)
 
-In object mode, click on the "Checking not Quad" button. Polygons with more than four sides will be selected, and they will be divided into triangles when exporting.
+In object mode, click on the `Checking not Quad` button. Polygons with more than four sides will be selected, and they will be divided into triangles when exporting.
 
-In object mode, click on the "Checking not Coplanarity" button.Polygons with four sides that are not coplanar will be selected and will be split into triangles when exporting.
+In object mode, click on the `Checking not Coplanarity` button.Polygons with four sides that are not coplanar will be selected and will be split into triangles when exporting.
 
 You can skip the step of bringing polygons to coplanarity, of course, and ignore the use of polygons with only four sides. However, as I said above, this will be converted to triangles. This means that the collision check time will be longer. 
 

@@ -14,4 +14,4 @@ You can skip the step of bringing polygons to coplanarity, of course, and ignore
 
 In the case of a single plane, which is coplanar and non-coplanar, the time will differ exactly twice.
 
-When assigning material to a polygon, it will be split into an additional **CollisionNode** when exporting. In this case, to configure the masks and display, select the desired material.
+When you assign a material to a polygon, it will be split into an additional **CollisionNode** with the name of the material when exporting. In this case, to configure the masks and display, select the desired material.

@@ -1,7 +1,7 @@
 ## Dependencies
 The plugin requires the [panda3d](https://github.com/panda3d/panda3d) package to work. 
 
-### Step 1
+### Step 1 (Optional)
 
 Update pip, in the blender, go to the "Scripting" tab.
 

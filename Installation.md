@@ -21,7 +21,7 @@ Click button, "Enter".
 
 ### Step 2
 
-After the pip update message, enter:
+Install panda:
 ```py
 pip.main(['install', 'panda3d'])
 ```

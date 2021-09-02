@@ -19,6 +19,8 @@ Click button, "Enter".
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_5.png)
 
+### Step 2
+
 After the pip update message, enter:
 ```py
 pip.main(['install', 'panda3d'])
@@ -29,7 +31,7 @@ Click button, "Enter"
 
 Do not pay attention to the warnings, they will not affect the functionality of the plugin.
 
-### Step 2
+### Step 3
 
 Now you can install the plugin.
 

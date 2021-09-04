@@ -19,9 +19,13 @@ Click button, "Enter".
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_5.png)
 
-### Step 2
+### Step 2 - Install panda
 
-Install panda:
+In the python command line, enter: 
+```py
+import pip
+```
+Click button, "Enter" and enter:
 ```py
 pip.main(['install', 'panda3d'])
 ```

@@ -32,8 +32,6 @@ Do not pay attention to the warnings, they will not affect the functionality of 
 
 ### Step 3 - Install plugin
 
-Now you can install plugin.
-
 1. Download it the plugin as a [zip](https://github.com/serkkz/Panda3DTools/releases/download/0.1/PandaTools.zip) file.
 2. Opening the settings window `Edit -> Preferences... -> Add-ons`
 3. Press the button `Install...`

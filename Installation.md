@@ -1,22 +1,8 @@
-### Step 1 - Update pip (Optional)
-
-Update pip, in the blender, go to the "Scripting" tab.
-
-![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
-
-In the python command line: 
-
-```py
-import pip
-pip.main(['install', '--upgrade', 'pip'])
-```
-Click button, "Enter".
-
-![Image alt](https://github.com/serkkz/res/blob/master/pic_5.png)
-
-### Step 2 - Install panda
+### Step 1 - Install panda
 
 Installation Panda3D in the blender, go to the "Scripting" tab.
+
+![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 
 In the python command line, enter: 
 ```py
@@ -29,7 +15,7 @@ Click button, "Enter"
 
 Do not pay attention to the warnings, they will not affect the functionality of the plugin.
 
-### Step 3 - Install plugin
+### Step 2 - Install plugin
 
 1. Download it the plugin as a [zip](https://github.com/serkkz/Panda3DTools/releases/download/0.1/PandaTools.zip) file.
 2. Opening the settings window `Edit -> Preferences... -> Add-ons`

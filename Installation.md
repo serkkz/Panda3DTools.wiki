@@ -1,18 +1,16 @@
 ## Dependencies
 The plugin requires the [panda3d](https://github.com/panda3d/panda3d) package to work. 
 
-### Step 1 (Optional)
+### Step 1 - Update pip (Optional)
 
 Update pip, in the blender, go to the "Scripting" tab.
 
 ![Image alt](https://github.com/serkkz/res/blob/master/pic_2.png)
 
-In the python command line, enter: 
+In the python command line: 
+
 ```py
 import pip
-```
-Click button, "Enter" and enter:
-```py
 pip.main(['install', '--upgrade', 'pip'])
 ```
 Click button, "Enter".
@@ -24,9 +22,6 @@ Click button, "Enter".
 In the python command line, enter: 
 ```py
 import pip
-```
-Click button, "Enter" and enter:
-```py
 pip.main(['install', 'panda3d'])
 ```
 Click button, "Enter"
@@ -35,9 +30,9 @@ Click button, "Enter"
 
 Do not pay attention to the warnings, they will not affect the functionality of the plugin.
 
-### Step 3
+### Step 3 - Install plugin
 
-Now you can install the plugin.
+Now you can install plugin.
 
 1. Download it the plugin as a [zip](https://github.com/serkkz/Panda3DTools/releases/download/0.1/PandaTools.zip) file.
 2. Opening the settings window `Edit -> Preferences... -> Add-ons`

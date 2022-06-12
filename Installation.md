@@ -7,7 +7,7 @@ Installation Panda3D in the blender, go to the "Scripting" tab.
 In the python command line, enter: 
 ```py
 import pip
-pip.main(['install', 'panda3d'])
+pip.main(['install', '--user', 'panda3d'])
 ```
 Click button, "Enter"
 
